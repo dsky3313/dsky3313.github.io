@@ -242,3 +242,9 @@ h3 { font-size: 1.1rem; }
 .content > pre {
   padding-left: 1rem;
 }
+/* ===== 관련된 글 썸네일 ===== */
+#related-posts .related-thumb {
+  aspect-ratio: 1.91 / 1;
+  object-fit: cover;
+  width: 100%;
+}
