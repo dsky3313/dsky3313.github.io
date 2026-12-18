@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm \"D:/github/dsky3313.github.io/_includes/metadata-hook.html\")",
+      "Bash(rmdir \"D:/github/dsky3313.github.io/_includes\")"
+    ]
+  }
+}
